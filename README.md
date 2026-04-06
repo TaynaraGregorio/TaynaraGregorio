@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou a Taynara Gregório
+# 👋 Olá! Eu sou a Taynara
 
 🎓 Estudante de **Engenharia de Software**  
 💻 Apaixonada por **desenvolvimento**  
