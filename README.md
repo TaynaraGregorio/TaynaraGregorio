@@ -1,7 +1,7 @@
 # 👋 Olá! Eu sou a Taynara
 
 🎓 Estudante do 8º período de **Engenharia de Software**
-💻 Apaixonada por **desenvolvimento Mobile e Web**
+💻 Apaixonada por **desenvolvimento de Software**
 🚀 Sempre em busca de aprendizado e evolução na área de tecnologia
 
 ---
